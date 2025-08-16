@@ -1,0 +1,28 @@
+{
+  "name": "oceanoverland-data",
+  "version": "1.0.0",
+  "description": "DynamoDB database and API for oceanoverland.com animal questions (Python CDK)",
+  "main": "index.js",
+  "scripts": {
+    "cdk": "cdk",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy",
+    "synth": "cdk synth",
+    "bootstrap": "cdk bootstrap",
+    "test": "python -m pytest"
+  },
+  "keywords": [
+    "aws",
+    "dynamodb",
+    "api",
+    "oceanoverland",
+    "animals",
+    "python",
+    "cdk"
+  ],
+  "author": "OceanOverland",
+  "license": "MIT",
+  "devDependencies": {
+    "aws-cdk": "^2.100.0"
+  }
+}
